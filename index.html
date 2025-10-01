@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Teal Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🛍️ Teal Shop</h1>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="accessories">Accessories</option>
+      </select>
+    </div>
+    <button id="cartBtn">Cart 🛒 (<span id="cartCount">0</span>)</button>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <section class="products" id="productList"></section>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart" id="cart">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="closeCartBtn" class="close-btn">×</button>
+      </div>
+      <div id="cartItems"></div>
+      <div class="cart-total">
+        Total: <span id="cartTotal">0</span> KES
+      </div>
+      <button id="checkoutBtn">Checkout</button>
+      <button id="continueBtn">Continue Shopping</button>
+      <button id="clearCart">Clear Cart</button>
+    </aside>
+  </main>
+
+  <!-- Product Details Modal -->
+  <div id="modal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close-modal">&times;</span>
+    <img id="modalImg" class="modal-product-img" src="" alt="Product Image">
+    <h3 id="modalName"></h3>
+    <p id="modalPrice"></p>
+    <p id="modalDesc"></p>
+    <button id="modalAddToCart">Add to Cart</button>
+  </div>
+</div>
+
+
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal">
+    <div class="modal-content">
+      <h2>Checkout</h2>
+      <p>Your total is <span id="checkoutTotal">0</span> KES.</p>
+      <form id="checkoutForm">
+        <input type="text" id="customerName" placeholder="Full Name" required>
+        <input type="email" id="customerEmail" placeholder="Email Address" required>
+        <select id="paymentMethod" required>
+          <option value="">Select Payment Method</option>
+          <option value="mpesa">M-Pesa</option>
+          <option value="card">Credit/Debit Card</option>
+          <option value="paypal">PayPal</option>
+        </select>
+      </form>
+      <button id="confirmCheckout">Confirm</button>
+      <button id="cancelCheckout">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Teal Shop. Built by Martha codes-del.
+  <p>teal shop – For demo purposes only. Not a real shop.</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
